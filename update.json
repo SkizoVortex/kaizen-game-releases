@@ -1,0 +1,9 @@
+{
+  "packageName": "com.skizo.tactical",
+  "versionCode": 5,
+  "versionName": "5.0",
+  "minSupportedVersionCode": 5,
+  "downloadUrl": "https://github.com/SkizoVortex/kaizen-game-releases/releases/download/v5.0/app-release.apk",
+  "sha256": "aae386200982c0b2b49e50ad2bf052c95755feac008713d742f5beaae9fd083f",
+  "notes": "Initial release of Kaizen Game v5.0 with HUD, DND Shield, and optional Shizuku Engine."
+}
